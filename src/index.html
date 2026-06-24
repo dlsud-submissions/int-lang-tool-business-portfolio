@@ -3,7 +3,522 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Sealsie — Harp Seal Accessories</title>
+    <link rel="stylesheet" href="./styles.css " />
   </head>
-  <body></body>
+  <body>
+    <!-- ══════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════ -->
+    <header class="navbar">
+      <div class="container navbar__inner">
+        <!-- Logo -->
+        <a href="#" class="navbar__logo">
+          <!-- PLACEHOLDER: Replace the emoji below with your actual logo image -->
+          <!-- <img src="assets/logo.png" alt="Sealsie logo" class="navbar__logo-img" /> -->
+          <div class="navbar__logo-img">🦭</div>
+          <span class="navbar__brand">Seal<span>sie</span></span>
+        </a>
+
+        <!-- Navigation -->
+        <nav>
+          <ul class="navbar__nav">
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="#newsletter">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- CTA -->
+        <div class="navbar__actions">
+          <button
+            class="btn btn--outline"
+            style="padding: 0.55rem 1.2rem; font-size: 0.88rem"
+          >
+            🛒 Cart (0)
+          </button>
+          <button
+            class="btn btn--primary"
+            style="padding: 0.55rem 1.2rem; font-size: 0.88rem"
+          >
+            Shop Now
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ══════════════════════════════════════════
+       HERO
+  ══════════════════════════════════════════ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <!-- Copy -->
+        <div class="hero__text">
+          <p class="hero__eyebrow">✦ Handcrafted with love &amp; fluff</p>
+          <h1 class="hero__title">
+            The cutest<br />
+            <em>harp seal</em><br />
+            accessories around
+          </h1>
+          <p class="hero__desc">
+            From squishy plushies to icy-cool keychains — bring a little arctic
+            magic into your everyday life.
+          </p>
+          <div class="hero__actions">
+            <a href="#products" class="btn btn--primary">Browse the Shop</a>
+            <a href="#about" class="btn btn--outline">Our Story</a>
+          </div>
+          <div class="hero__stats">
+            <div>
+              <span class="hero__stat-num">2,400+</span>
+              <span class="hero__stat-lbl">Happy customers</span>
+            </div>
+            <div>
+              <span class="hero__stat-num">50+</span>
+              <span class="hero__stat-lbl">Unique designs</span>
+            </div>
+            <div>
+              <span class="hero__stat-num">4.9 ★</span>
+              <span class="hero__stat-lbl">Average rating</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual -->
+        <div class="hero__visual">
+          <div class="hero__image-wrap">
+            <!-- PLACEHOLDER: Replace with your hero product image -->
+            <!-- <img src="assets/hero-seal.png" alt="Harp seal plush" /> -->
+            <div class="hero__image-placeholder">🦭</div>
+          </div>
+
+          <!-- Floating badge -->
+          <div class="hero__badge">
+            <span>🌊</span>
+            <span>Free shipping on ₱999+</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave divider (signature element) -->
+    <div class="wave-divider">
+      <svg
+        viewBox="0 0 1440 70"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="none"
+      >
+        <path
+          d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,70 L0,70 Z"
+          fill="#FAF3EC"
+        />
+      </svg>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+       FEATURED PRODUCTS
+  ══════════════════════════════════════════ -->
+    <section class="featured" id="products">
+      <div class="container">
+        <div class="featured__header">
+          <span class="section-label">Our Collection</span>
+          <h2>Designed for seal lovers</h2>
+          <p>
+            Every item is thoughtfully crafted to bring joy — whether you're
+            gifting or treating yourself.
+          </p>
+        </div>
+
+        <!-- Category tabs -->
+        <div class="category-tabs">
+          <button class="tab active">All</button>
+          <button class="tab">Plushies</button>
+          <button class="tab">Keychains</button>
+          <button class="tab">Stickers</button>
+          <button class="tab">Apparel</button>
+          <button class="tab">Bundles</button>
+        </div>
+
+        <!-- Product grid -->
+        <div class="product-grid">
+          <!-- Product Card 1 -->
+          <div class="product-card">
+            <div class="product-card__img">
+              <!-- PLACEHOLDER: Replace with product image -->
+              <!-- <img src="assets/products/plush-classic.jpg" alt="Classic Harp Seal Plush" /> -->
+              🧸
+              <span class="product-card__badge">Bestseller</span>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__name">Classic Harp Seal Plush</p>
+              <p class="product-card__desc">
+                Super-soft, huggable, 30 cm. The one that started it all.
+              </p>
+              <div class="product-card__footer">
+                <span class="product-card__price"
+                  >₱549 <span class="original">₱699</span></span
+                >
+                <button class="add-btn" aria-label="Add to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 2 -->
+          <div class="product-card">
+            <div class="product-card__img">
+              <!-- PLACEHOLDER: Replace with product image -->
+              🔑
+              <span class="product-card__badge">New</span>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__name">Baby Seal Keychain</p>
+              <p class="product-card__desc">
+                Puffy acrylic charm with a silver lobster clasp. Clip anywhere.
+              </p>
+              <div class="product-card__footer">
+                <span class="product-card__price">₱199</span>
+                <button class="add-btn" aria-label="Add to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 3 -->
+          <div class="product-card">
+            <div class="product-card__img">
+              <!-- PLACEHOLDER: Replace with product image -->
+              🌊
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__name">Arctic Sticker Pack (6 pcs)</p>
+              <p class="product-card__desc">
+                Waterproof vinyl stickers. Seal poses, ice floes, and more.
+              </p>
+              <div class="product-card__footer">
+                <span class="product-card__price">₱149</span>
+                <button class="add-btn" aria-label="Add to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 4 -->
+          <div class="product-card">
+            <div class="product-card__img">
+              <!-- PLACEHOLDER: Replace with product image -->
+              👕
+              <span class="product-card__badge">Limited</span>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__name">Seal Squad Tote Bag</p>
+              <p class="product-card__desc">
+                Canvas tote with an original seal illustration. Market-ready.
+              </p>
+              <div class="product-card__footer">
+                <span class="product-card__price">₱349</span>
+                <button class="add-btn" aria-label="Add to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 5 -->
+          <div class="product-card">
+            <div class="product-card__img">
+              <!-- PLACEHOLDER: Replace with product image -->
+              ☕
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__name">Seal &amp; Snooze Mug</p>
+              <p class="product-card__desc">
+                11 oz ceramic mug. Dishwasher safe, morning mood approved.
+              </p>
+              <div class="product-card__footer">
+                <span class="product-card__price">₱429</span>
+                <button class="add-btn" aria-label="Add to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Product Card 6 -->
+          <div class="product-card">
+            <div class="product-card__img">
+              <!-- PLACEHOLDER: Replace with product image -->
+              🎁
+              <span class="product-card__badge">Bundle</span>
+            </div>
+            <div class="product-card__body">
+              <p class="product-card__name">Arctic Starter Bundle</p>
+              <p class="product-card__desc">
+                1 plush + 1 keychain + sticker pack. Perfect gift set.
+              </p>
+              <div class="product-card__footer">
+                <span class="product-card__price"
+                  >₱799 <span class="original">₱997</span></span
+                >
+                <button class="add-btn" aria-label="Add to cart">+</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- /product-grid -->
+      </div>
+    </section>
+
+    <!-- Wave divider -->
+    <div class="wave-divider" style="background: #faf3ec">
+      <svg
+        viewBox="0 0 1440 70"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="none"
+      >
+        <path
+          d="M0,30 C360,70 1080,0 1440,30 L1440,70 L0,70 Z"
+          fill="#E8F4F8"
+        />
+      </svg>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+       ABOUT
+  ══════════════════════════════════════════ -->
+    <section class="about" id="about">
+      <div class="container about__inner">
+        <!-- Gallery placeholders -->
+        <div class="about__gallery">
+          <div class="about__photo">
+            <!-- PLACEHOLDER: Main about photo -->
+            <!-- <img src="assets/about-main.jpg" alt="The Sealsie studio" /> -->
+            🦭
+          </div>
+          <div class="about__photo">
+            <!-- PLACEHOLDER: About photo 2 -->
+            🧵
+          </div>
+          <div class="about__photo">
+            <!-- PLACEHOLDER: About photo 3 -->
+            📦
+          </div>
+        </div>
+
+        <!-- Text -->
+        <div class="about__content">
+          <span class="section-label">Our Story</span>
+          <h2>Born from a love of the Arctic's most adorable resident</h2>
+          <p>
+            Sealsie started in 2023 when our founder couldn't stop drawing harp
+            seal pups on her notebook margins. What began as a small sticker
+            side-project quickly grew into a full collection of accessories that
+            fans of all ages have fallen for.
+          </p>
+          <p>
+            Every design is original, every plush is tested for squishiness, and
+            every order is packed with care (plus a free sticker surprise!).
+          </p>
+          <ul class="value-list">
+            <li>Original illustrations — no stock art, ever</li>
+            <li>Ethically sourced materials</li>
+            <li>Eco-friendly packaging</li>
+            <li>A free surprise sticker with every order</li>
+          </ul>
+          <a href="#products" class="btn btn--primary">Shop the Collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       TESTIMONIALS
+  ══════════════════════════════════════════ -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="testimonials__header">
+          <span
+            class="section-label"
+            style="background: rgba(184, 220, 232, 0.15); color: var(--sky)"
+            >Happy Customers</span
+          >
+          <h2>The seal squad speaks</h2>
+          <p>Real reviews from real seal enthusiasts</p>
+        </div>
+
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">
+              "I ordered the Classic Plush for my daughter and she hasn't put it
+              down for a week. Worth every peso — the quality is incredible."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">👩</div>
+              <div>
+                <p class="testimonial-card__name">Maria S.</p>
+                <p class="testimonial-card__handle">@marias · Manila</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">
+              "The sticker pack is absolutely adorable. The waterproof quality
+              is real — I put one on my water bottle and it's survived months."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">🧑</div>
+              <div>
+                <p class="testimonial-card__name">Carlos D.</p>
+                <p class="testimonial-card__handle">@carlxd · Cebu</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testimonial-card__stars">★★★★★</div>
+            <p class="testimonial-card__text">
+              "Ordered the Arctic Bundle as a gift — the packaging alone made my
+              friend tear up. Fast shipping too. 10/10 will order again!"
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">👩</div>
+              <div>
+                <p class="testimonial-card__name">Alyssa R.</p>
+                <p class="testimonial-card__handle">@alyssaramos · Cavite</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       NEWSLETTER
+  ══════════════════════════════════════════ -->
+    <section class="newsletter" id="newsletter">
+      <div class="container">
+        <div class="newsletter__inner">
+          <span class="section-label">Stay in the Loop</span>
+          <h2>New drops, exclusive deals — right to your inbox</h2>
+          <p>
+            Join the seal squad and get 10% off your first order when you sign
+            up.
+          </p>
+          <div class="newsletter__form">
+            <input
+              class="newsletter__input"
+              type="email"
+              placeholder="your@email.com"
+              aria-label="Email address"
+            />
+            <button class="btn btn--primary">Subscribe 🦭</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════ -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <!-- Brand column -->
+          <div class="footer__brand">
+            <div
+              style="
+                display: flex;
+                align-items: center;
+                gap: 0.6rem;
+                margin-bottom: 0.25rem;
+              "
+            >
+              <span style="font-size: 1.6rem">🦭</span>
+              <span
+                style="
+                  font-family: &quot;Nunito&quot;, sans-serif;
+                  font-weight: 900;
+                  font-size: 1.3rem;
+                  color: var(--white);
+                "
+                >Seal<span style="color: var(--sky)">sie</span></span
+              >
+            </div>
+            <p>
+              Handcrafted harp seal accessories bringing a little arctic joy to
+              your everyday life. Based in the Philippines, shipped worldwide.
+            </p>
+          </div>
+
+          <!-- Shop column -->
+          <div class="footer__col">
+            <h4>Shop</h4>
+            <ul>
+              <li>Plushies</li>
+              <li>Keychains</li>
+              <li>Stickers</li>
+              <li>Apparel</li>
+              <li>Gift Bundles</li>
+            </ul>
+          </div>
+
+          <!-- Info column -->
+          <div class="footer__col">
+            <h4>Info</h4>
+            <ul>
+              <li>About Us</li>
+              <li>Sizing Guide</li>
+              <li>Shipping Policy</li>
+              <li>Returns &amp; FAQs</li>
+              <li>Wholesale</li>
+            </ul>
+          </div>
+
+          <!-- Follow column -->
+          <div class="footer__col">
+            <h4>Follow</h4>
+            <ul>
+              <li>Instagram</li>
+              <li>TikTok</li>
+              <li>Facebook</li>
+              <li>Shopee</li>
+              <li>Lazada</li>
+            </ul>
+          </div>
+        </div>
+        <!-- /footer__grid -->
+
+        <div class="footer__bottom">
+          <span>© 2026 Sealsie. All rights reserved.</span>
+          <span>Made with 🦭 in the Philippines</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ══════════════════════════════════════════
+       JS — Tab interaction (lightweight)
+  ══════════════════════════════════════════ -->
+    <script>
+      // Category tab toggle
+      document.querySelectorAll(".tab").forEach((tab) => {
+        tab.addEventListener("click", () => {
+          document
+            .querySelectorAll(".tab")
+            .forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+          // TODO: add filtering logic when real product data is connected
+        });
+      });
+
+      // Add to cart button (placeholder)
+      document.querySelectorAll(".add-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          btn.textContent = "✓";
+          btn.style.background = "var(--ocean)";
+          btn.style.color = "var(--white)";
+          setTimeout(() => {
+            btn.textContent = "+";
+            btn.style.background = "";
+            btn.style.color = "";
+          }, 1200);
+        });
+      });
+    </script>
+  </body>
 </html>
