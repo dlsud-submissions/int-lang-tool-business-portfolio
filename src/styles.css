@@ -419,6 +419,15 @@ h3 {
   justify-content: center;
   font-size: 5rem;
   position: relative;
+  overflow: hidden;
+}
+
+.product-card__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .product-card__badge {
@@ -514,29 +523,19 @@ h3 {
   align-items: center;
 }
 
-.about__gallery {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-}
-
-.about__photo {
+.about__single-img {
   border-radius: var(--radius);
-  aspect-ratio: 1;
-  background: var(--frost);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 3.5rem;
   overflow: hidden;
+  box-shadow: var(--shadow-md);
+  aspect-ratio: 4/5;
+  background: var(--frost);
 }
 
-.about__photo:first-child {
-  grid-row: span 2;
-  border-radius: var(--radius);
-  aspect-ratio: unset;
-  font-size: 5rem;
-  background: var(--sky);
+.about__single-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 .about__content p {
