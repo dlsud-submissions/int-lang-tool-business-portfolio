@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Sealsie — Harp Seal Accessories</title>
     <link rel="stylesheet" href="./styles.css " />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
   </head>
   <body>
     <!-- ══════════════════════════════════════════
@@ -37,9 +38,9 @@
         <div class="navbar__actions">
           <button
             class="btn btn--outline"
-            style="padding: 0.55rem 1.2rem; font-size: 0.88rem"
+            style="padding: 0.55rem 1.2rem; font-size: 0.88rem; display:inline-flex; align-items:center; gap:0.4rem;"
           >
-            🛒 Cart (0)
+            <i data-lucide="shopping-cart" style="width:16px;height:16px;"></i> Cart (0)
           </button>
           <button
             class="btn btn--primary"
@@ -58,7 +59,7 @@
       <div class="container hero__inner">
         <!-- Copy -->
         <div class="hero__text">
-          <p class="hero__eyebrow">✦ Handcrafted with love &amp; fluff</p>
+          <p class="hero__eyebrow"><i data-lucide="sparkles" style="width:14px;height:14px;vertical-align:middle;margin-right:4px;"></i> Handcrafted with love &amp; fluff</p>
           <h1 class="hero__title">
             The cutest<br />
             <em>harp seal</em><br />
@@ -94,13 +95,12 @@
             <!-- PLACEHOLDER: Replace with your hero product image -->
             <!-- <img src="assets/hero-seal.png" alt="Harp seal plush" /> -->
             <div class="hero__image-placeholder">
-              <img src="assets/common/hero.png" alt="Classic Harp Seal Plush" />
+              <img src="assets/common/hero.png" alt="Floating Seal" />
             </div>
           </div>
 
-          <!-- Floating badge -->
           <div class="hero__badge">
-            <span>🌊</span>
+            <i data-lucide="truck" style="width:16px;height:16px;color:var(--ocean);"></i>
             <span>Free shipping on ₱999+</span>
           </div>
         </div>
@@ -166,7 +166,7 @@
                 <span class="product-card__price"
                   >₱549 <span class="original">₱699</span></span
                 >
-                <button class="add-btn" aria-label="Add to cart">+</button>
+                <button class="add-btn" aria-label="Add to cart"><i data-lucide="plus" style="width:16px;height:16px;"></i></button>
               </div>
             </div>
           </div>
@@ -188,7 +188,7 @@
               </p>
               <div class="product-card__footer">
                 <span class="product-card__price">₱199</span>
-                <button class="add-btn" aria-label="Add to cart">+</button>
+                <button class="add-btn" aria-label="Add to cart"><i data-lucide="plus" style="width:16px;height:16px;"></i></button>
               </div>
             </div>
           </div>
@@ -209,7 +209,7 @@
               </p>
               <div class="product-card__footer">
                 <span class="product-card__price">₱149</span>
-                <button class="add-btn" aria-label="Add to cart">+</button>
+                <button class="add-btn" aria-label="Add to cart"><i data-lucide="plus" style="width:16px;height:16px;"></i></button>
               </div>
             </div>
           </div>
@@ -230,7 +230,7 @@
               </p>
               <div class="product-card__footer">
                 <span class="product-card__price">₱349</span>
-                <button class="add-btn" aria-label="Add to cart">+</button>
+                <button class="add-btn" aria-label="Add to cart"><i data-lucide="plus" style="width:16px;height:16px;"></i></button>
               </div>
             </div>
           </div>
@@ -247,7 +247,7 @@
               </p>
               <div class="product-card__footer">
                 <span class="product-card__price">₱429</span>
-                <button class="add-btn" aria-label="Add to cart">+</button>
+                <button class="add-btn" aria-label="Add to cart"><i data-lucide="plus" style="width:16px;height:16px;"></i></button>
               </div>
             </div>
           </div>
@@ -270,7 +270,7 @@
                 <span class="product-card__price"
                   >₱799 <span class="original">₱997</span></span
                 >
-                <button class="add-btn" aria-label="Add to cart">+</button>
+                <button class="add-btn" aria-label="Add to cart"><i data-lucide="plus" style="width:16px;height:16px;"></i></button>
               </div>
             </div>
           </div>
@@ -298,23 +298,12 @@
   ══════════════════════════════════════════ -->
     <section class="about" id="about">
       <div class="container about__inner">
-        <!-- Gallery placeholders -->
-        <div class="about__gallery">
-          <div class="about__photo">
-            <!-- PLACEHOLDER: Main about photo -->
-            <!-- <img src="assets/about-main.jpg" alt="The Sealsie studio" /> -->
-            🦭
-          </div>
-          <div class="about__photo">
-            <img
-              src="assets/about/sealsie-studio.jpg"
-              alt="The Sealsie studio"
-            />
-          </div>
-          <div class="about__photo">
-            <!-- PLACEHOLDER: About photo 3 -->
-            📦
-          </div>
+        <!-- Single about image -->
+        <div class="about__single-img">
+          <img
+            src="assets/about/sealsie-studio.jpg"
+            alt="The Sealsie studio"
+          />
         </div>
 
         <!-- Text -->
@@ -365,11 +354,7 @@
               down for a week. Worth every peso — the quality is incredible."
             </p>
             <div class="testimonial-card__author">
-              <div class="testimonial-card__avatar">👩</div>
-              <div>
-                <p class="testimonial-card__name">Maria S.</p>
-                <p class="testimonial-card__handle">@marias · Manila</p>
-              </div>
+              <div class="testimonial-card__avatar"><i data-lucide="user" style="width:20px;height:20px;color:var(--deep);"></i></div>
             </div>
           </div>
 
@@ -380,7 +365,7 @@
               is real — I put one on my water bottle and it's survived months."
             </p>
             <div class="testimonial-card__author">
-              <div class="testimonial-card__avatar">🧑</div>
+              <div class="testimonial-card__avatar"><i data-lucide="user" style="width:20px;height:20px;color:var(--deep);"></i></div>
               <div>
                 <p class="testimonial-card__name">Carlos D.</p>
                 <p class="testimonial-card__handle">@carlxd · Cebu</p>
@@ -395,9 +380,7 @@
               friend tear up. Fast shipping too. 10/10 will order again!"
             </p>
             <div class="testimonial-card__author">
-              <div class="testimonial-card__avatar">👩</div>
-              <div>
-                <p class="testimonial-card__name">Alyssa R.</p>
+              <div class="testimonial-card__avatar"><i data-lucide="user" style="width:20px;height:20px;color:var(--deep);"></i></div>
                 <p class="testimonial-card__handle">@alyssaramos · Cavite</p>
               </div>
             </div>
@@ -425,7 +408,9 @@
               placeholder="your@email.com"
               aria-label="Email address"
             />
-            <button class="btn btn--primary">Subscribe 🦭</button>
+            <button class="btn btn--primary" style="display:inline-flex;align-items:center;gap:0.4rem;">
+              Subscribe <i data-lucide="send" style="width:15px;height:15px;"></i>
+            </button>
           </div>
         </div>
       </div>
@@ -437,7 +422,6 @@
     <footer class="footer">
       <div class="container">
         <div class="footer__grid">
-          <!-- Brand column -->
           <div class="footer__brand">
             <div
               style="
@@ -447,7 +431,7 @@
                 margin-bottom: 0.25rem;
               "
             >
-              <span style="font-size: 1.6rem">🦭</span>
+              <i data-lucide="fish" style="width:26px;height:26px;color:var(--sky);"></i>
               <span
                 style="
                   font-family: &quot;Nunito&quot;, sans-serif;
@@ -504,7 +488,7 @@
 
         <div class="footer__bottom">
           <span>© 2026 Sealsie. All rights reserved.</span>
-          <span>Made with 🦭 in the Philippines</span>
+          <span>Made with <i data-lucide="heart" style="width:13px;height:13px;vertical-align:middle;color:var(--sky);display:inline-block;"></i> in the Philippines</span>
         </div>
       </div>
     </footer>
@@ -527,16 +511,21 @@
       // Add to cart button (placeholder)
       document.querySelectorAll(".add-btn").forEach((btn) => {
         btn.addEventListener("click", (e) => {
-          btn.textContent = "✓";
+          btn.innerHTML = '<i data-lucide="check" style="width:16px;height:16px;"></i>';
           btn.style.background = "var(--ocean)";
           btn.style.color = "var(--white)";
+          lucide.createIcons();
           setTimeout(() => {
-            btn.textContent = "+";
+            btn.innerHTML = '<i data-lucide="plus" style="width:16px;height:16px;"></i>';
             btn.style.background = "";
             btn.style.color = "";
+            lucide.createIcons();
           }, 1200);
         });
       });
+
+      // Init Lucide icons
+      lucide.createIcons();
     </script>
   </body>
 </html>
